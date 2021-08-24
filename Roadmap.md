@@ -6,8 +6,10 @@ The mod could be ported to 1.16.5 and such. It's very unlikely I'll do this myse
 
 The question with this approach is how performant it would be. Blocks, for example, would need to be wrapped in instances a hypothetical `ABlock` class, which would probably increase the amount of object allocations significantly. Maybe it's not a concern though; the only way to be sure would be to try it and profile it!
 
-The only other mod I know of with an approach like this is [Immersive Railroading](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading) 
-using [Universal Mod Core](https://www.curseforge.com/minecraft/mc-mods/universal-mod-core).
+Mods I know that use abstractions like this to share code between multiple platforms:
+* [Immersive Railroading](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading) 
+  * using [Universal Mod Core](https://www.curseforge.com/minecraft/mc-mods/universal-mod-core) (runs on various Forge and Fabric versions)
+* [OpenTerrainGenerator](https://github.com/PG85/OpenTerrainGenerator) (runs on Forge and Bukkit 1.12.2)
 
 ## Document the soundpack format
 
