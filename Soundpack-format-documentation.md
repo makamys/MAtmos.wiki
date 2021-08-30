@@ -158,7 +158,7 @@ An event is a one-shot sound.
 * `path`: each time the sound plays, it will be randomly chosen from this list. These must be defined in `sounds.json`.
 
 ## Dynamic
-Collections of (sheet, index) pairs can be defined here, which can be used as a single value to base conditions on.
+Collections of (sheet, index) pairs can be defined here, which can be used as a single value to base conditions on. These will appear in the `_DYNAMIC` sheet.
 ### Example
 ```
 "Glass (Small)": {
