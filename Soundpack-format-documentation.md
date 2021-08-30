@@ -60,7 +60,7 @@ A *set* collects the value of multiple conditions into one value.
 
 ## Machines
 *Machines* are responsible for playing sounds. When a machine is active, the sound associated to it will play. The associated sound can be an *event* (a one-shot sound) or a *stream* (a longer sound that can loop).
-### Example
+### Example (with event)
 ```
 "Small amounts of water, outdoor": {
   "allow": [
@@ -85,6 +85,26 @@ A *set* collects the value of multiple conditions into one value.
 	  "delay_start": 3.0
 	}
   ]
+},
+```
+### Example (with stream)
+```
+"Rain outdoors": {
+  "allow": [
+	"Rain outdoors"
+  ],
+  "restrict": [
+	"Keep vanilla rain"
+  ],
+  "fadein": 2.0,
+  "fadeout": 2.0,
+  "stream": {
+	"path": "matmos_hl/loop/rain.ogg",
+	"vol": 0.2,
+	"pitch": 1.0,
+	"looping": true,
+	"pause": false
+  }
 },
 ```
 ### Fields
