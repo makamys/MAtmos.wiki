@@ -4,8 +4,26 @@ In MAtmos, *soundpacks* are used to define what sounds to play, and when. A soun
 A soundpack consists of one or more *expansions*, which are used to group sounds together. The volume of each expansion can be tweaked individually. The list of expansions is defined in `assets/matmos/expansions.json`.
 An expansion must have a *database*, which is a defines when each of its sounds should be played. These use a JSON format.
 
+If you're creating a soundpack, it's highly recommended that you look at existing ones for reference, like [Default](https://github.com/makamys/MAtmos-2016-Default) or [Zen](https://github.com/makamys/MAtmos-2020-Zen).
+
 # Expansion database
-An expansion database is a JSON object, which can have a field for each of the following components.
+An expansion database is a JSON object, which can have a field for each of the following components. For example, conditions go in the `condition` field of the object, sets go in the `set` field, and so on, like this:
+```
+{
+  "condition": {
+    "Nearby water": {
+      "sheet": "_DYNAMIC",
+      "index": "Water (Small)",
+      "symbol": "GREATER",
+      "value": "4"
+    },
+    // other conditions...
+  },
+  "set": {
+    // the sets...
+  }
+}
+```
 
 ## Conditions
 A *condition* is a condition upon the value of an index in a sheet.
